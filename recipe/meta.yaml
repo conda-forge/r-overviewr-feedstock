@@ -3,7 +3,7 @@
 
 package:
   name: r-overviewr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d1c4733bee2a964fc151b0241869fd6aad039f82433516029837639de5e84dab
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
